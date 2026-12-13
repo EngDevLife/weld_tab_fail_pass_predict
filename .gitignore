@@ -1,0 +1,15 @@
+# 빌드 산출물
+*.bin
+*.elf
+*.o
+
+# 보안 데이터
+data/
+
+# onnx 및 모델 가중치
+*.onnx
+*.pth
+
+# 파이썬 캐쉬 및 설정
+.vscode/
+__pycache__/
