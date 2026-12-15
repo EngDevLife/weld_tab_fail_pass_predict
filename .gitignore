@@ -9,7 +9,14 @@ data/
 # onnx 및 모델 가중치
 *.onnx
 *.pth
+*.pt
+*.tflite
 
 # 파이썬 캐쉬 및 설정
 .vscode/
 __pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 편집기 설정
+.vscode/
